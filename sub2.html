@@ -18,42 +18,42 @@
   <body>
     <div class="container">
       <header>
-        <h1>설정</h1>
+        <h1 data-i18n="title">설정</h1>
       </header>
       <!-- === account === -->
       <section class="account">
-        <h2>계정</h2>
+        <h2 data-i18n="account">계정</h2>
         <ul class="account-area">
-          <li>사용자 설정</li>
-          <li>백업</li>
-          <li class="data-reset">데이터 초기화</li>
+          <li data-i18n="userSetting">사용자 설정</li>
+          <li data-i18n="backup">백업</li>
+          <li class="data-reset" data-i18n="dataReset">데이터 초기화</li>
         </ul>
       </section>
       <!-- === app === -->
       <section class="app">
-        <h2>앱 설정</h2>
+        <h2 data-i18n="appSetting">앱 설정</h2>
         <ul class="app-area">
-          <li class="select-theme">테마 설정</li>
-          <li class="select-lang">언어 설정</li>
+          <li class="select-theme" data-i18n="selectTheme">테마 설정</li>
+          <li class="select-lang" data-i18n="selectLang">언어 설정</li>
         </ul>
       </section>
       <!-- === other === -->
       <section class="other">
-        <h2>기타</h2>
+        <h2 data-i18n="otherInfo">기타</h2>
         <ul class="other-area">
-          <li>앱 정보</li>
-          <li>정책</li>
+          <li data-i18n="appInfo">앱 정보</li>
+          <li data-i18n="policy">정책</li>
         </ul>
       </section>
       <!-- === dimmed === -->
       <div class="modal-dimmed"></div>
       <!-- === setting-screen === -->
       <div class="color-theme">
-        <h2>테마 설정</h2>
+        <h2 data-i18n="selectTheme">테마 설정</h2>
         <button class="theme-close-btn" aria-label="테마 설정 닫기"></button>
         <ul class="color-list">
           <li class="item basic">
-            <span class="color-text">blue (기본)</span>
+            <span class="color-text" data-i18n="colorDefault">blue (기본)</span>
             <div class="check-mark"></div>
           </li>
           <li class="item green">
@@ -78,7 +78,7 @@
           </li>
         </ul>
         <div class="theme-set">
-          <h2>설정하기</h2>
+          <h2 data-i18n="themeSet">설정하기</h2>
         </div>
       </div>
       <div
@@ -87,12 +87,12 @@
         aria-modal="true"
         aria-labelledby="lang-message"
       >
-        <h2 id="lang-message">언어 설정</h2>
+        <h2 id="lang-message" data-i18n="langMessage">언어 설정</h2>
         <button class="lang-close-btn" aria-label="언어 설정 닫기"></button>
         <ul class="lang-list">
           <li>
             <input type="radio" name="lang" id="system" value="system" />
-            <label for="system">시스템 설정</label>
+            <label for="system" data-i18n="setSystem">시스템 설정</label>
           </li>
           <li>
             <input type="radio" name="lang" id="korean" value="korean" />
@@ -102,21 +102,9 @@
             <input type="radio" name="lang" id="english" value="english" />
             <label for="english">English</label>
           </li>
-          <li>
-            <input type="radio" name="lang" id="japanese" value="japanese" />
-            <label for="japanese">日本語</label>
-          </li>
-          <li>
-            <input type="radio" name="lang" id="chinese" value="chinese" />
-            <label for="chinese">中文</label>
-          </li>
-          <li>
-            <input type="radio" name="lang" id="spanish" value="spanish" />
-            <label for="spanish">Español</label>
-          </li>
         </ul>
         <div class="lang-set">
-          <h2>설정하기</h2>
+          <h2 data-i18n="langSet">설정하기</h2>
         </div>
       </div>
       <!-- === modal === -->
@@ -126,11 +114,13 @@
         aria-modal="true"
         aria-labelledby="reset-message"
       >
-        <p id="reset-message">정말 삭제하시겠습니까?</p>
-        <span>삭제한 데이터는 복구할 수 없습니다.</span>
+        <p id="reset-message" data-i18n="resetMessage">
+          정말 삭제하시겠습니까?
+        </p>
+        <span data-i18n="resetInfo">삭제한 데이터는 복구할 수 없습니다.</span>
         <ul class="reset-btn-group">
-          <li class="reset-btn">삭제</li>
-          <li class="cancel-btn">취소</li>
+          <li class="reset-btn" data-i18n="resetBtn">삭제</li>
+          <li class="cancel-btn" data-i18n="cancelBtn">취소</li>
         </ul>
       </div>
       <!-- === nav === -->

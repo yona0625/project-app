@@ -1,3 +1,4 @@
+import { applyLang } from "./lang.js";
 /* 데이터 리셋 */
 const userDataReset = {
   init: function () {
@@ -43,15 +44,16 @@ const selectTheme = {
     const themeSetBtn = document.querySelector(".theme-set");
     const themeItems = document.querySelectorAll(".color-list .item");
 
-    /* 테마 불러오기 */
+    /* 불러오기(getItem) */
+    // 테마
     const savedThemeColor = localStorage.getItem("userTheme") || "basic";
     this.applyTheme(savedThemeColor);
-
-    /* 맨 처음 초기 체크마크 표시, 이 경우 basic이므로 blue(기본) */
-    /* 새로 고침해도 유지됨. */
     document
       .querySelector(`.color-list .${savedThemeColor}`)
       .classList.add("selected");
+    // 언어
+    const savedLangValue = localStorage.getItem("userLang") || "korean";
+    applyLang(savedLangValue);
 
     /* 테마 색상 클릭 시 */
     themeItems.forEach((colorItem) => {
@@ -109,14 +111,23 @@ const selectLang = {
       langList.classList.add("open");
       dimmed.classList.add("active");
     });
-    langCloseBtn.addEventListener("click", () => {
+    langSetBtn.addEventListener("click", () => {
       langList.classList.remove("open");
       dimmed.classList.remove("active");
+      /* 언어 적용 */
+      const langChecked = document.querySelector("input[name=lang]:checked");
+      if (!langChecked) return;
+      const selectedLang = langChecked.value;
+      applyLang(selectedLang);
+
+      /* 새로고침 시 유지(저장) */
+      localStorage.setItem("userLang", selectedLang);
     });
-    langSetBtn.addEventListener("click", () => {
+    langCloseBtn.addEventListener("click", () => {
       langList.classList.remove("open");
       dimmed.classList.remove("active");
     });
   },
 };
+
 selectLang.init();
