@@ -1,5 +1,5 @@
 export const dict = {
-  ko: {
+  korean: {
     title: "설정",
     account: "계정",
     userSetting: "사용자 설정",
@@ -21,7 +21,7 @@ export const dict = {
     resetBtn: "삭제",
     cancelBtn: "취소",
   },
-  en: {
+  english: {
     title: "Settings",
     account: "Account",
     userSetting: "User Settings",
@@ -44,3 +44,18 @@ export const dict = {
     cancelBtn: "Cancel",
   },
 };
+/* 언어 설정 적용 */
+export function applyLang(lang) {
+
+  // 시스템 설정 값
+  if (lang === "system") {
+    lang = navigator.language.startsWith("ko") ? "korean" : "english";
+  }
+  if (!dict[lang]) return;
+
+  const langEng = document.querySelectorAll("[data-i18n]");
+  langEng.forEach((el) => {
+    const langKey = el.dataset.i18n;
+    el.textContent = dict[lang][langKey];
+  });
+}
