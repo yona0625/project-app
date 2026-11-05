@@ -133,10 +133,10 @@ const customFunction = {
     /* 기본 값 혹은 초기화 시: 기본 (doing) 아이콘 */
     if (icon === "default" || icon === null) {
       applyIcon = "doing";
-      iconPath = "public/icons/icon-doing.svg";
+      iconPath = `public/icons/icon-doing.svg`;
     } else {
       applyIcon = icon;
-      iconPath = "public/icons/custom/icon-${icon}.svg";
+      iconPath = `public/icons/custom/icon-${icon}.svg`;
     }
     const maskURI = `url('${iconPath}')`;
 

@@ -26,15 +26,18 @@ function renderTasks(tasks, onActionSheetOpen) {
     const todoItem = document.createElement("div");
     todoItem.className = "todo-item";
 
+    const iconPath =
+      !task.icon || task.icon === "default"
+        ? "icon-doing"
+        : `custom/icon-${task.icon}`;
     const checkIcon = task.done ? "icon-aftercheck" : "icon-beforecheck";
-    const alarmIcon = task.alarm ? "icon-alarm" : "";
 
     todoItem.innerHTML = `
          <div class=
          "icon icon-doing"
          style="background-color: ${task.color};
-         -webkit-mask-image: url('public/icons/${task.icon === "default" ? "icon-doing" : "custom/icon-" + task.icon}.svg');
-         mask-image: url('public/icons/${task.icon === "default" ? "icon-doing" : "custom/icon-" + task.icon}.svg');">
+         -webkit-mask-image: url('public/icons/${iconPath}.svg');
+         mask-image: url('public/icons/${iconPath}.svg');">
          </div>
          <div class="todo-text">
             <h3 style="color: ${task.color}">${task.title}</h3>
@@ -108,10 +111,11 @@ function initTaskModal(initTask) {
   const iconPreview = document.querySelector(".icon-preview");
   const titleResult = document.querySelector(".title-result span");
   const previewTitle = document.querySelector(".preview-text h3");
-  const maskURI =
-    initTask.icon === "default"
-      ? `url('public/icons/icon-doing.svg')`
-      : `url('public/icons/custom/icon-${initTask.icon}.svg')`;
+  const iconPath =
+    !initTask.icon || initTask.icon === "default"
+      ? "icon-doing"
+      : `custom/icon-${initTask.icon}`;
+  const maskURI = `url('public/icons/${iconPath}.svg')`;
 
   /* add-modal */
   taskName.value = initTask.title;
