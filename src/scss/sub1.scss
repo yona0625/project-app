@@ -8,10 +8,12 @@
 
   --main_color_light: #a6c6f1;
 }
+
 header span {
   color: var(--main_color);
 }
-/* === mascot start === */
+
+/* -- mascot start -- */
 .mascot {
   display: flex;
   margin-top: 45px;
@@ -53,6 +55,7 @@ header span {
     }
   }
 }
+
 .expression {
   width: 9px;
   height: 11px;
@@ -62,6 +65,7 @@ header span {
   transform: translateY(-50%);
   display: flex;
 }
+
 .left-eye,
 .right-eye {
   position: absolute;
@@ -71,12 +75,15 @@ header span {
   background: var(--main_text);
   animation: blink 4s ease-in-out infinite;
 }
+
 .left-eye {
   left: 0;
 }
+
 .right-eye {
   right: 0;
 }
+
 .mouth {
   width: 6px;
   height: 4px;
@@ -87,9 +94,8 @@ header span {
   transform: translateX(-50%);
   border-radius: 4px 4px 20px 20px;
 }
-/* === mascot end === */
 
-/* === chart start === */
+/* -- chart start -- */
 .chart {
   margin-top: 40px;
   &-title {
@@ -150,6 +156,7 @@ header span {
     height: 245px;
   }
 }
+
 .report {
   margin-top: 25px;
   &-title {
@@ -185,6 +192,7 @@ header span {
     }
   }
 }
+
 .rank {
   width: 30px;
   height: 30px;
@@ -195,6 +203,7 @@ header span {
   border-radius: 50%;
   font-weight: bold;
 }
+
 .total {
   background-color: #f0f0f0;
   & .rank {
@@ -206,9 +215,8 @@ header span {
     font-weight: bold;
   }
 }
-/* === chart end === */
 
-/* === keyframe test === */
+/* === keyframe === */
 @keyframes floating {
   0% {
     transform: translateY(0);

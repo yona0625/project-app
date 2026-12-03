@@ -17,7 +17,7 @@ header span {
   color: var(--main_color);
 }
 
-/* -- section -- */
+/* === section === */
 section:not(:last-child) {
   margin-top: 20px;
 }
@@ -29,7 +29,7 @@ section > ul {
   margin-top: 15px;
 }
 
-/* === account start === */
+/* -- account start -- */
 .account-area {
   border: 1px solid var(--border_color);
   border-radius: 10px;
@@ -53,8 +53,7 @@ section > ul {
   color: red;
 }
 
-/* === account end === */
-/* === app start === */
+/* -- app start -- */
 .app-area {
   border: 1px solid var(--border_color);
   border-radius: 10px;
@@ -74,8 +73,7 @@ section > ul {
   border-bottom: 1px solid transparent;
 }
 
-/* === app end === */
-/* === other start === */
+/* -- other start -- */
 .other-area {
   border: 1px solid var(--border_color);
   border-radius: 10px;
@@ -95,8 +93,7 @@ section > ul {
   border-bottom: 1px solid transparent;
 }
 
-/* === other end === */
-/* -- modal -- */
+/* -- modal start -- */
 .data-reset-modal {
   width: 320px;
   position: absolute;
@@ -148,8 +145,7 @@ section > ul {
   border: 1px solid var(--sub_color);
 }
 
-/* -- setting-screen -- */
-/* dimmed */
+/* -- setting-screen start -- */
 .modal-dimmed {
   position: absolute;
   top: 0;
@@ -164,7 +160,7 @@ section > ul {
   display: block;
 }
 
-/* === theme start === */
+/* -- theme start -- */
 .color-theme {
   position: absolute;
   top: 0;
@@ -239,8 +235,8 @@ section > ul {
   display: block;
 }
 
-/* 변수 컬러 영향에서 제외하기 위해 고정값 지정 */
 .basic {
+  /* 변수 컬러 영향에서 제외하기 위해 고정값 지정 */
   background-color: #4c8ce4;
 }
 .basic .color-text {
@@ -300,8 +296,7 @@ section > ul {
   font-size: 16px;
 }
 
-/* === theme end === */
-/* === language start === */
+/* -- language start -- */
 .lang-setting {
   position: absolute;
   top: 50%;
@@ -384,6 +379,4 @@ input[name=lang] {
 input[name=lang]:checked + label::before {
   background-color: var(--main_color);
   border-color: var(--main_color);
-}
-
-/* === language end === *//*# sourceMappingURL=sub2.css.map */
+}/*# sourceMappingURL=sub2.css.map */

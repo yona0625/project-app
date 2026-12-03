@@ -74,7 +74,7 @@
             <p aria-live="polite">활기찬 하루 되세요!</p>
           </div>
         </section>
-        <!-- todo -->
+        <!-- === todo === -->
         <section class="todo">
           <ul class="todo-status">
             <li class="todo-doing">
@@ -98,24 +98,20 @@
           </div>
         </section>
       </div>
-      <!-- task-add-btn -->
-      <!-- <div class="task-add-btn"></div> -->
       <button class="task-add-btn" aria-label="할 일 추가"></button>
-
+      <!-- === toast === -->
       <div class="toast">
         <span class="toast-msg">제목을 입력해 주세요</span>
         <div class="toast-cancel">취소하기</div>
       </div>
-      <!-- --- 모달 --- -->
+      <!-- === modal === -->
       <div class="modal-area">
         <div class="main-dimmed"></div>
         <div class="sub-dimmed"></div>
-        <!-- 추가 -->
+        <!-- 할 일 추가 -->
         <div class="add-modal" inert>
           <h2>할 일을 추가하세요</h2>
-          <!-- <div class="task-x-btn"></div> -->
           <button class="task-x-btn" aria-label="닫기"></button>
-
           <input
             type="text"
             id="task-name"
@@ -182,7 +178,6 @@
         <!-- 커스텀 -->
         <div class="custom-modal" inert>
           <h2>커스텀</h2>
-          <!-- <div class="custom-x-btn"></div> -->
           <button class="custom-x-btn" aria-label="닫기"></button>
           <div class="custom-preview">
             <h3>미리보기</h3>
@@ -201,29 +196,23 @@
               <li class="reset-color"></li>
             </ul>
           </div>
-          <!-- icon- 접두사와 충돌 방지를 위해 임시로 mark- 로 지정 -->
           <div class="mark-list">
-            <!-- 활동 -->
             <div class="mark-routine mark-section">
               <h3>활동</h3>
               <ul></ul>
             </div>
-            <!-- 공부/업무 -->
             <div class="mark-work mark-section">
               <h3>공부/업무</h3>
               <ul></ul>
             </div>
-            <!-- 생활 -->
             <div class="mark-daily mark-section">
               <h3>생활</h3>
               <ul></ul>
             </div>
-            <!-- 취미 -->
             <div class="mark-hobby mark-section">
               <h3>취미</h3>
               <ul></ul>
             </div>
-            <!-- 기타 -->
             <div class="mark-others mark-section">
               <h3>기타</h3>
               <ul></ul>
@@ -235,7 +224,6 @@
         </div>
         <!-- 알람 -->
         <div class="alarm-modal" inert>
-          <!-- <div class="alarm-x-btn"></div> -->
           <button class="alarm-x-btn" aria-label="닫기"></button>
           <div class="alarm-time">
             <div class="time-wrapper">
@@ -252,7 +240,7 @@
           <div class="day-wrapper">
             <div class="alarm-day">
               <h3>요일 설정</h3>
-              <span class="day-status"> 테스트입니다. </span>
+              <span class="day-status"></span>
             </div>
             <ul class="day-list">
               <li class="mon day-item">월</li>
@@ -275,7 +263,6 @@
         </div>
         <!-- 수정/삭제 -->
         <div class="action-sheet" inert>
-          <!-- <div class="action-x-btn"></div> -->
           <button class="action-x-btn" aria-label="닫기"></button>
           <div class="action-set">
             <div class="action-edit">
@@ -289,13 +276,11 @@
           </div>
         </div>
       </div>
-
       <!-- === nav === -->
       <nav>
         <div class="nav-area">
           <ul class="menu-item">
             <li class="active">
-              <!-- 현재 위치 -->
               <a href="index.html" aria-current="page">
                 <div class="icon icon-home"></div>
                 <span class="sr-only">홈</span>

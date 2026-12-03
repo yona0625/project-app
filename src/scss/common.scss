@@ -4,6 +4,18 @@
   box-sizing: border-box;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 body,
 input::placeholder {
   font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
@@ -80,7 +92,7 @@ header h1 {
   color: var(--main_text);
 }
 
-/* == nav == */
+/* -- nav start -- */
 nav {
   width: 100%;
   height: 60px;
@@ -98,6 +110,7 @@ nav {
   height: 100%;
 }
 
+/* -- menu start -- */
 .menu-item {
   display: flex;
   justify-content: space-between;
@@ -119,6 +132,7 @@ nav {
   height: 100%;
 }
 
+/* -- icon start -- */
 .icon-home,
 .icon-chart,
 .icon-setting {
@@ -127,19 +141,6 @@ nav {
   height: 100%;
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-/* 이중 선택자로 기존 icon과 충돌 방지 */
 .menu-item li.active .icon {
   background-color: var(--main_color);
 }
@@ -159,7 +160,6 @@ nav {
   -webkit-mask-image: url("../../public/icons/nav-setting.svg");
 }
 
-/* == icon test == */
 .icon {
   display: inline-flex;
   width: 24px;
